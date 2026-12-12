@@ -1,0 +1,4 @@
+numpy
+soundfile
+mlx-whisper ; sys_platform == "darwin"
+yt-dlp
